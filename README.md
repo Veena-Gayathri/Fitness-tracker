@@ -9,10 +9,6 @@ The app currently supports:
 - Push-up
 - Shoulder Press
 
-## Demo
-
-
-
 ## Features
 
 - In-app exercise selection menu with keyboard and mouse selection
@@ -74,7 +70,7 @@ Or open `Gym_Tracker.ipynb` and run the launcher cell.
 When the app starts:
 
 1. Choose an exercise from the OpenCV menu by clicking a card or pressing `1`-`4`.
-2. The webcam opens and shows the selected exercise.
+2. The webcam opens and you can perform the selected exercise.
 3. Use on-screen controls or keyboard shortcuts:
    - `p`: pause/resume
    - `s`: stop workout
@@ -109,13 +105,6 @@ Each profile defines:
 - minimum range of motion
 - required frame count
 - tracked joint angles
-
-The bicep curl behavior is preserved from the original tracker:
-
-- `angle > 160` enters the down/ready stage
-- `angle < 30` from the down stage counts one rep
-
-Other exercises follow the same simple state-machine pattern with their own thresholds.
 
 ## Analytics
 
