@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+mediapipe_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Runtime data
+workout_data.csv
+workout_history.json
+
+# MediaPipe model artifacts
+*.task
+
+# Logs and temp files
+*.log
+tmp/
+temp/
